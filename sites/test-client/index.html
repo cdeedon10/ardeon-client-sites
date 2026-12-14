@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TEST SITE - Sample Plumbing Co.</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1b1f23;background:#f6f7f8}
+.banner{background:#b42318;color:#fff;text-align:center;padding:8px 12px;font-weight:600;font-size:14px}
+.wrap{max-width:960px;margin:0 auto;padding:24px 18px}
+.hero{display:grid;gap:22px;grid-template-columns:1fr}
+@media(min-width:820px){.hero{grid-template-columns:1.3fr 1fr;align-items:start}}
+h1{font-size:2rem;line-height:1.15;margin:.2em 0}
+.card{background:#fff;border:1px solid #e3e6ea;border-radius:12px;padding:18px}
+label{display:block;font-size:.85rem;color:#4a535c;margin:10px 0 4px}
+input,textarea{width:100%;padding:10px;border:1px solid #cfd5db;border-radius:8px;font:inherit}
+button{margin-top:14px;width:100%;padding:12px;border:0;border-radius:999px;background:#0f766e;color:#fff;font:600 1rem system-ui;cursor:pointer}
+.ok{display:none;color:#0f766e;font-weight:600;margin-top:10px}
+footer{color:#6b7580;font-size:.85rem;padding:30px 18px;text-align:center}
+</style>
+</head>
+<body>
+<div class="banner">TEST SITE. Not a real business. Made to test the Ardeon website setup.</div>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <p>Made-up plumber, Redding, CA</p>
+      <h1>Sample Plumbing Co.</h1>
+      <p>This is a fake business used only to test how client websites are hosted, connected to a domain, and how the "Request a time" form emails the owner.</p>
+      <p>Phone: (000) 000-0000 (fake)</p>
+    </div>
+    <form class="card" name="request" method="POST" data-netlify="true" netlify-honeypot="company" action="/thanks.html">
+      <input type="hidden" name="form-name" value="request">
+      <p hidden><label>Leave empty <input name="company"></label></p>
+      <strong>Request a time</strong>
+      <label for="n">Your name</label><input id="n" name="name" required autocomplete="name">
+      <label for="p">Phone</label><input id="p" name="phone" type="tel" required autocomplete="tel">
+      <label for="e">Email (optional)</label><input id="e" name="email" type="email" autocomplete="email">
+      <label for="m">What do you need?</label><textarea id="m" name="message" rows="3" required></textarea>
+      <button type="submit">Send request</button>
+    </form>
+  </div>
+</div>
+<footer>Test site. Built by Ardeon Systems.</footer>
+</body>
+</html>
