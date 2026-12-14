@@ -13,3 +13,5 @@ A change in one client's folder only redeploys that client's site. Netlify skips
 `sites/test-client` is a fake business used to test the setup. It is marked noindex.
 
 This repository is public. Never put passwords, keys or client private info here.
+
+Each client folder has a small `netlify.toml` that says "publish this folder". Copy it from `sites/test-client` when you add a client.
